@@ -1,0 +1,6 @@
+# robots.txt für koerper-seele-gesundheit.com
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.koerper-seele-gesundheit.com/sitemap.xml
